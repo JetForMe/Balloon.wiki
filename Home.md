@@ -1,6 +1,6 @@
 # High-Altitude Balloon Controller
 
-This will be the second balloon controller I make.[^1] Features:
+This will be the second balloon controller I make[^1]. Features:
 
 * RP2040-based controller (Pi Zero, probably).
 * RFD900 radio link (probably limited to 64 kbps).
