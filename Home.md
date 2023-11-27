@@ -23,4 +23,10 @@ the payload will encounter the following:
 * -60 °C minimum temperature, encountered between 11 and 20 km (very few sensors can read this low)
 * 183 Pa minimum pressure (very few sensors can read this low)
 
+## Links
+
+* https://en.wikipedia.org/wiki/U.S._Standard_Atmosphere
+
+---
+
 [^1]: The first was based on an old Make Controller [board](https://makezine.com/article/maker-news/make-controller-kit/) and a custom PCB with Microhard radio, pressure sensor, thermistors, and GPS. It also had a backup APRS transmitter and two GoPro cameras.
