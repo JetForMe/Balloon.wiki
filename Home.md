@@ -23,6 +23,14 @@ the payload will encounter the following:
 * -60 °C minimum temperature, encountered between 11 and 20 km (very few sensors can read this low)
 * 183 Pa minimum pressure (very few sensors can read this low)
 
+## Image Downlink
+
+I was able to get CircuitPython code running on an RPi Pico (RP2040), with an Arducam SPI connected.
+It can capture a 1920x1600 image, JPEG compress it to under 100 KB, which should download at 64 kbps
+in under 15 seconds, more with error correction, retry, and interleaving with other packets.
+
+But it works, and it would be pretty cool to have.
+
 ## Links
 
 * https://en.wikipedia.org/wiki/U.S._Standard_Atmosphere
