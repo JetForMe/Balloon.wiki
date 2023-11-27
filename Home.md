@@ -16,4 +16,11 @@ This will be the second balloon controller I make[^1]. Features:
 * GoPro cameras, one up, one out.
 * Power distribution to controller & GoPros. APRS has separate supply (depending on weight).
 
+A high-altitude balloon flight puts unique requirements on sensors. On the way to 31,000 m,
+the payload will encounter the following:
+
+* 31 km maximum altitude (very few GPSs can operate this high)
+* -60 °C minimum temperature (very few sensors can read this low)
+* 183 Pa minimum pressure (very few sensors can read this low)
+
 [^1]: The first was based on an old Make Controller [board](https://makezine.com/article/maker-news/make-controller-kit/) and a custom PCB with Microhard radio, pressure sensor, thermistors, and GPS. It also had a backup APRS transmitter and two GoPro cameras.
