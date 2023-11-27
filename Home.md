@@ -5,9 +5,11 @@ This will be the second balloon controller I make[^1]. Features:
 * RP2040-based controller (Pi Zero, probably).
 * RFD900 radio link (probably limited to 64 kbps).
 * APRS backup link.
+* HA GPS.
 * Pressure sensor.
 * Internal and external temperature sensors, as well as sensors on the GoPros.
-* HA GPS.
+* Current & voltage sensor (measure power and battery voltage).
+* Coulomb counter?
 * On-board SD card for logging (downlink is unreliable).
 * Camera for downlink (hopefully we can get some low-res images).
 * MAVLINK protocol (not sure if I can find a way to send images).
