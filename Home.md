@@ -25,7 +25,7 @@ the payload will encounter the following:
 
 ## Image Downlink
 
-I was able to get CircuitPython code running on an RPi Pico (RP2040), with an Arducam SPI connected.
+I was able to get some crude CircuitPython code running on an RPi Pico (RP2040), with an Arducam SPI connected.
 It can capture a 1920x1600 image, JPEG compress it to under 100 KB, which should download at 64 kbps
 in under 15 seconds, more with error correction, retry, and interleaving with other packets.
 
