@@ -15,5 +15,7 @@ https://raspberrypi.stackexchange.com/questions/104464/where-are-the-uarts-on-th
 
 ```
 $ vcgencmd measure_temp
-temp=32.6'C
+temp=32.6'C  # GPU temp
+$ cat /sys/class/thermal/thermal_zone0/temp
+32128        # Divide by 1000 to get CPU temp
 ```
