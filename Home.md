@@ -2,7 +2,7 @@
 
 This will be the second balloon controller I make[^1]. Features:
 
-* RP2040-based controller (Pi Zero, probably).
+* RP2040-based controller (Pi Pico, but that has some issues. Maybe an alternative RP2040. Maybe a Pi Zero!).
 * RFD900 radio link (probably limited to 64 kbps).
 * APRS backup link.
 * HA GPS.
