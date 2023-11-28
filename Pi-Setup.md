@@ -10,3 +10,10 @@ What a PITA. Why are there only two ports on most Pis, and they both use the sam
 Anyway, Pi 4 has a lot more.
 
 https://raspberrypi.stackexchange.com/questions/104464/where-are-the-uarts-on-the-raspberry-pi-4
+
+## Pi CPU Temperature
+
+```
+$ vcgencmd measure_temp
+temp=32.6'C
+```
